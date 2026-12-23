@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1618" viewBox="0 0 1800 1618" font-family="Helvetica, Arial, sans-serif">
+<rect width="1800" height="1618" fill="#ffffff"/>
+<rect x="0" y="0" width="1800" height="118" fill="#3d8c9f"/>
+<text x="40" y="62" font-size="48" font-weight="bold" fill="#ffffff">ZONE CENTRALE</text>
+<text x="40" y="96" font-size="22" fill="#ffffff">ZooParc de Beauval — Plan de visite 2026 · Reconstitution schématique</text>
+<rect x="40" y="150" width="1180" height="1398" fill="#e7f2f5" stroke="#3d8c9f" stroke-width="2" rx="10"/>
+<text x="56" y="180" font-size="18" font-style="italic" fill="#3d8c9f">Disposition schématique des aires (ordre géographique d’après le plan officiel — haut = nord)</text>
+<rect x="60" y="206" width="400" height="170" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 68 206 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="70" y="228" font-size="17" font-weight="bold" fill="#ffffff">L'odyssée des lions de mer</text>
+<text x="72" y="258" font-size="13" font-style="italic" fill="#555555">Aire 32 — Nouveauté 2026. Expérience immersive avec les</text>
+<text x="72" y="278" font-size="13" font-style="italic" fill="#555555">otaries dans une ambiance ludique et aquatique.</text>
+<text x="72" y="298" font-size="13" font-style="italic" fill="#555555">Difficile de résister à leurs facéties et aux liens</text>
+<text x="72" y="318" font-size="13" font-style="italic" fill="#555555">complices les unissant à leurs soigneurs. Vingt minutes</text>
+<text x="72" y="338" font-size="13" font-style="italic" fill="#555555">d'émotions fortes !</text>
+<rect x="480" y="206" width="400" height="208" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 488 206 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="490" y="228" font-size="17" font-weight="bold" fill="#ffffff">Les allées des petits singes</text>
+<circle cx="498" cy="253" r="10" fill="#3d8c9f"/>
+<text x="498" y="257" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">26</text>
+<text x="516" y="258" font-size="15" fill="#222222">Cercopithèques et moustacs</text>
+<circle cx="498" cy="276" r="10" fill="#3d8c9f"/>
+<text x="498" y="280" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">27</text>
+<text x="516" y="281" font-size="15" fill="#222222">Grues et cigognes</text>
+<circle cx="498" cy="299" r="10" fill="#3d8c9f"/>
+<text x="498" y="303" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">28</text>
+<text x="516" y="304" font-size="15" fill="#222222">Lémuriens et atèles à face rouge</text>
+<circle cx="498" cy="322" r="10" fill="#3d8c9f"/>
+<text x="498" y="326" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">29</text>
+<text x="516" y="327" font-size="15" fill="#222222">Magots</text>
+<circle cx="498" cy="345" r="10" fill="#3d8c9f"/>
+<text x="498" y="349" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">30</text>
+<text x="516" y="350" font-size="15" fill="#222222">Ratons-laveurs</text>
+<circle cx="498" cy="368" r="10" fill="#3d8c9f"/>
+<text x="498" y="372" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">31</text>
+<text x="516" y="373" font-size="15" fill="#222222">Loutres naines d’Asie, binturongs</text>
+<rect x="60" y="434" width="400" height="277" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 68 434 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="70" y="456" font-size="17" font-weight="bold" fill="#ffffff">Le bois des fauves</text>
+<circle cx="78" cy="481" r="10" fill="#3d8c9f"/>
+<text x="78" y="485" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">12</text>
+<text x="96" y="486" font-size="15" fill="#222222">Panthères de Perse</text>
+<circle cx="78" cy="504" r="10" fill="#3d8c9f"/>
+<text x="78" y="508" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">13</text>
+<text x="96" y="509" font-size="15" fill="#222222">Servals, caracals</text>
+<circle cx="78" cy="527" r="10" fill="#3d8c9f"/>
+<text x="78" y="531" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">14</text>
+<text x="96" y="532" font-size="15" fill="#222222">Tigres de Sumatra</text>
+<circle cx="78" cy="550" r="10" fill="#3d8c9f"/>
+<text x="78" y="554" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">15</text>
+<text x="96" y="555" font-size="15" fill="#222222">Tigres blancs</text>
+<circle cx="78" cy="573" r="10" fill="#3d8c9f"/>
+<text x="78" y="577" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">16</text>
+<text x="96" y="578" font-size="15" fill="#222222">Jaguars</text>
+<circle cx="78" cy="596" r="10" fill="#3d8c9f"/>
+<text x="78" y="600" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">17</text>
+<text x="96" y="601" font-size="15" fill="#222222">Coatis roux</text>
+<circle cx="78" cy="619" r="10" fill="#3d8c9f"/>
+<text x="78" y="623" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">18</text>
+<text x="96" y="624" font-size="15" fill="#222222">Chiens de prairie</text>
+<circle cx="78" cy="642" r="10" fill="#3d8c9f"/>
+<text x="78" y="646" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">19</text>
+<text x="96" y="647" font-size="15" fill="#222222">Pumas</text>
+<circle cx="78" cy="665" r="10" fill="#3d8c9f"/>
+<text x="78" y="669" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">20</text>
+<text x="96" y="670" font-size="15" fill="#222222">Hyènes</text>
+<rect x="480" y="434" width="420" height="162" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 488 434 h 404 a 8 8 0 0 1 8 8 v 24 h -420 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="490" y="456" font-size="17" font-weight="bold" fill="#ffffff">La savane africanaine</text>
+<circle cx="498" cy="481" r="10" fill="#3d8c9f"/>
+<text x="498" y="485" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">22</text>
+<text x="516" y="486" font-size="15" fill="#222222">Tortues à éperons</text>
+<circle cx="498" cy="504" r="10" fill="#3d8c9f"/>
+<text x="498" y="508" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">23</text>
+<text x="516" y="509" font-size="15" fill="#222222">Maison des animaux</text>
+<circle cx="498" cy="527" r="10" fill="#3d8c9f"/>
+<text x="498" y="531" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">24</text>
+<text x="516" y="532" font-size="15" fill="#222222">Mangoustes naines du Sud</text>
+<circle cx="498" cy="550" r="10" fill="#3d8c9f"/>
+<text x="498" y="554" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">25</text>
+<text x="516" y="555" font-size="15" fill="#222222">Zèbres, girafes, rhinocéros, gazelles de Mhorr…</text>
+<rect x="60" y="731" width="400" height="93" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 68 731 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="70" y="753" font-size="17" font-weight="bold" fill="#ffffff">Le territoire des guépards</text>
+<circle cx="78" cy="778" r="10" fill="#3d8c9f"/>
+<text x="78" y="782" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">21</text>
+<text x="96" y="783" font-size="15" fill="#222222">Guépards</text>
+<rect x="480" y="731" width="400" height="185" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 488 731 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="490" y="753" font-size="17" font-weight="bold" fill="#ffffff">La serre des chimpanzés et orangs-outans</text>
+<circle cx="498" cy="778" r="10" fill="#3d8c9f"/>
+<text x="498" y="782" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">33</text>
+<text x="516" y="783" font-size="15" fill="#222222">Chimpanzés</text>
+<circle cx="498" cy="801" r="10" fill="#3d8c9f"/>
+<text x="498" y="805" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">34</text>
+<text x="516" y="806" font-size="15" fill="#222222">Île extérieure des chimpanzés</text>
+<circle cx="498" cy="824" r="10" fill="#3d8c9f"/>
+<text x="498" y="828" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">35</text>
+<text x="516" y="829" font-size="15" fill="#222222">Orangs-outans</text>
+<circle cx="498" cy="847" r="10" fill="#3d8c9f"/>
+<text x="498" y="851" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">36</text>
+<text x="516" y="852" font-size="15" fill="#222222">Île extérieure des orangs-outans</text>
+<circle cx="498" cy="870" r="10" fill="#3d8c9f"/>
+<text x="498" y="874" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">37</text>
+<text x="516" y="875" font-size="15" fill="#222222">Vivarium</text>
+<rect x="60" y="936" width="400" height="208" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 68 936 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="70" y="958" font-size="17" font-weight="bold" fill="#ffffff">La serre des gorilles</text>
+<circle cx="78" cy="983" r="10" fill="#3d8c9f"/>
+<text x="78" y="987" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">38</text>
+<text x="96" y="988" font-size="15" fill="#222222">Gorilles mâles</text>
+<circle cx="78" cy="1006" r="10" fill="#3d8c9f"/>
+<text x="78" y="1010" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">39</text>
+<text x="96" y="1011" font-size="15" fill="#222222">Île extérieure des gorilles</text>
+<circle cx="78" cy="1029" r="10" fill="#3d8c9f"/>
+<text x="78" y="1033" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">40</text>
+<text x="96" y="1034" font-size="15" fill="#222222">Gorilles</text>
+<circle cx="78" cy="1052" r="10" fill="#3d8c9f"/>
+<text x="78" y="1056" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">41</text>
+<text x="96" y="1057" font-size="15" fill="#222222">Raies</text>
+<circle cx="78" cy="1075" r="10" fill="#3d8c9f"/>
+<text x="78" y="1079" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">42</text>
+<text x="96" y="1080" font-size="15" fill="#222222">Pélicans</text>
+<circle cx="78" cy="1098" r="10" fill="#3d8c9f"/>
+<text x="78" y="1102" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">43</text>
+<text x="96" y="1103" font-size="15" fill="#222222">Ânes de Somalie et oryx beïsa</text>
+<rect x="480" y="936" width="400" height="110" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 488 936 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="490" y="958" font-size="17" font-weight="bold" fill="#ffffff">La maison Beauval Nature</text>
+<text x="492" y="988" font-size="13" font-style="italic" fill="#555555">Aire 11. Rejoignez-nous pour protéger la biodiversité :</text>
+<text x="492" y="1008" font-size="13" font-style="italic" fill="#555555">jeux, parrainages et rencontres vous attendent !</text>
+<rect x="60" y="1164" width="400" height="139" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 68 1164 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="70" y="1186" font-size="17" font-weight="bold" fill="#ffffff">L'allée historique</text>
+<circle cx="78" cy="1211" r="10" fill="#3d8c9f"/>
+<text x="78" y="1215" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="96" y="1216" font-size="15" fill="#222222">Îles des lémuriens et des colobes</text>
+<circle cx="78" cy="1234" r="10" fill="#3d8c9f"/>
+<text x="78" y="1238" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="96" y="1239" font-size="15" fill="#222222">Gibbons à favoris roux</text>
+<circle cx="78" cy="1257" r="10" fill="#3d8c9f"/>
+<text x="78" y="1261" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="96" y="1262" font-size="15" fill="#222222">Rivière des canards exotiques</text>
+<rect x="480" y="1164" width="400" height="116" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 488 1164 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="490" y="1186" font-size="17" font-weight="bold" fill="#ffffff">La rotonde des perroquets</text>
+<circle cx="498" cy="1211" r="10" fill="#3d8c9f"/>
+<text x="498" y="1215" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="516" y="1216" font-size="15" fill="#222222">Volières des oiseaux</text>
+<circle cx="498" cy="1234" r="10" fill="#3d8c9f"/>
+<text x="498" y="1238" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="516" y="1239" font-size="15" fill="#222222">Perroquets</text>
+<rect x="60" y="1323" width="400" height="185" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 68 1323 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="70" y="1345" font-size="17" font-weight="bold" fill="#ffffff">La serre tropicale des oiseaux</text>
+<circle cx="78" cy="1370" r="10" fill="#3d8c9f"/>
+<text x="78" y="1374" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<text x="96" y="1375" font-size="15" fill="#222222">Calaos rhinocéros</text>
+<circle cx="78" cy="1393" r="10" fill="#3d8c9f"/>
+<text x="78" y="1397" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<text x="96" y="1398" font-size="15" fill="#222222">Paresseux</text>
+<circle cx="78" cy="1416" r="10" fill="#3d8c9f"/>
+<text x="78" y="1420" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<text x="96" y="1421" font-size="15" fill="#222222">Nurserie</text>
+<circle cx="78" cy="1439" r="10" fill="#3d8c9f"/>
+<text x="78" y="1443" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">9</text>
+<text x="96" y="1444" font-size="15" fill="#222222">Perroquets et rapaces</text>
+<circle cx="78" cy="1462" r="10" fill="#3d8c9f"/>
+<text x="78" y="1466" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">10</text>
+<text x="96" y="1467" font-size="15" fill="#222222">Baie des manchots</text>
+<rect x="480" y="1323" width="400" height="93" rx="8" fill="#ffffff" stroke="#3d8c9f" stroke-width="2"/>
+<path d="M 488 1323 h 384 a 8 8 0 0 1 8 8 v 24 h -400 v -24 a 8 8 0 0 1 8 -8 z" fill="#3d8c9f"/>
+<text x="490" y="1345" font-size="17" font-weight="bold" fill="#ffffff">La pampa sud-américaine</text>
+<circle cx="498" cy="1370" r="10" fill="#3d8c9f"/>
+<text x="498" y="1374" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">44</text>
+<text x="516" y="1375" font-size="15" fill="#222222">Tapirs terrestres, capybaras</text>
+<rect x="1250" y="150" width="510" height="1398" fill="#f7f7f7" stroke="#cccccc" stroke-width="1" rx="10"/>
+<text x="1270" y="194" font-size="24" font-weight="bold" fill="#3d8c9f">Restauration &amp; repos</text>
+<circle cx="1286" cy="226" r="14" fill="#3d8c9f"/>
+<text x="1286" y="232" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+<text x="1310" y="232" font-size="18" fill="#222222">Le Tropical</text>
+<circle cx="1286" cy="262" r="14" fill="#3d8c9f"/>
+<text x="1286" y="268" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">F</text>
+<text x="1310" y="268" font-size="18" fill="#222222">Les Makis Cattas</text>
+<circle cx="1286" cy="298" r="14" fill="#3d8c9f"/>
+<text x="1286" y="304" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">G</text>
+<text x="1310" y="304" font-size="18" fill="#222222">Crêperie La Roseraie</text>
+<circle cx="1286" cy="334" r="14" fill="#3d8c9f"/>
+<text x="1286" y="340" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">H</text>
+<text x="1310" y="340" font-size="18" fill="#222222">La Savane</text>
+<circle cx="1286" cy="370" r="14" fill="#3d8c9f"/>
+<text x="1286" y="376" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">I</text>
+<text x="1310" y="376" font-size="18" fill="#222222">Le Cahuita</text>
+<circle cx="1286" cy="406" r="14" fill="#3d8c9f"/>
+<text x="1286" y="412" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">J</text>
+<text x="1310" y="412" font-size="18" fill="#222222">Les Ouistitis</text>
+<circle cx="1286" cy="442" r="14" fill="#3d8c9f"/>
+<text x="1286" y="448" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">K</text>
+<text x="1310" y="448" font-size="18" fill="#222222">Les Orangs-outans</text>
+<circle cx="1286" cy="478" r="14" fill="#3d8c9f"/>
+<text x="1286" y="484" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">T</text>
+<text x="1310" y="484" font-size="18" fill="#222222">Le Serengeti</text>
+<text x="1270" y="526" font-size="24" font-weight="bold" fill="#3d8c9f">Accès &amp; services</text>
+<text x="1270" y="560" font-size="15" fill="#333333">• Poste de secours — secteur central (secouriste</text>
+<text x="1270" y="582" font-size="15" fill="#333333">  présent chaque jour)</text>
+<text x="1270" y="608" font-size="15" fill="#333333">• Défibrillateurs, ascenseurs, bornes photos</text>
+<text x="1270" y="634" font-size="15" fill="#333333">• Toilettes, change-bébés, location de poussette</text>
+<text x="1270" y="660" font-size="15" fill="#333333">• Aires de pique-nique et aires de jeux</text>
+<text x="1270" y="686" font-size="15" fill="#333333">• Salles pédagogiques / activités pédagogiques</text>
+<text x="1270" y="712" font-size="15" fill="#333333">• Liaisons intérieures entre les zones (1 km / 600</text>
+<text x="1270" y="734" font-size="15" fill="#333333">  m)</text>
+<text x="1270" y="760" font-size="15" fill="#333333">• Télécabine « Le Nuage de Beauval » : survol du</text>
+<text x="1270" y="782" font-size="15" fill="#333333">  parc à 35 m</text>
+<text x="1270" y="812" font-size="24" font-weight="bold" fill="#3d8c9f">Légende</text>
+<text x="1270" y="840" font-size="14" fill="#555555">Les numéros renvoient aux repères du plan officiel</text>
+<text x="1270" y="860" font-size="14" fill="#555555">2026. Les pastilles numérotées indiquent les</text>
+<text x="1270" y="880" font-size="14" fill="#555555">animaux ; les lettres A à V les points de</text>
+<text x="1270" y="900" font-size="14" fill="#555555">restauration.</text>
+<text x="40" y="1582" font-size="15" fill="#666666">Reconstitution schématique d’après le plan de visite officiel ZooParc de Beauval 2026 (Plan_de_visite_ZPB_2026_FR.pdf).</text>
+<text x="40" y="1604" font-size="15" fill="#666666">Les tracés exacts des allées (chemins) ne sont pas reproduits : se référer au plan officiel pour la navigation.</text>
+</svg>
